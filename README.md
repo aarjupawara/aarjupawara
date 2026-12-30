@@ -4,15 +4,15 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-aarjupawara-141b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aarjupawara)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1769aa?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarju-pawara/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aarju_pawara/)
 [![Email](https://img.shields.io/badge/Email-Contact-6546b8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarjupawara2007@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aarju_pawara/)
 [![NightOwl](https://img.shields.io/badge/Live%20Project-NightOwl-087e9b?style=for-the-badge&logo=streamlit&logoColor=white)](https://nightowl-intelligence-mzrpky2tenhu59qyday9gk.streamlit.app)
 
-*Building intelligent, reliable and explainable systems to solve real-world problems.*
+<img src="./intro.svg" width="100%" alt="Building intelligent, reliable and explainable systems to solve real-world problems." />
 
 </div>
 
-## About me
+## <img src="./section-about.svg" alt="About me" width="100%" />
 
 I'm **Aarju Pawara**, a B.Tech Artificial Intelligence undergraduate at **Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat**.
 
@@ -24,7 +24,7 @@ My interests lie at the intersection of artificial intelligence, machine learnin
 - Developing data-driven business intelligence and decision-support systems.
 - Continuously improving my problem-solving and software engineering skills.
 
-## Featured projects
+## <img src="./section-projects.svg" alt="Featured projects" width="100%" />
 
 ### [NightOwl Intelligence](https://github.com/aarjupawara/nightowl-intelligence)
 
@@ -122,7 +122,18 @@ An analytical study of keyboard interaction behaviour using the CMU Keystroke Dy
 
 [Explore all public repositories →](https://github.com/aarjupawara?tab=repositories)
 
-## Research experience
+## <img src="./section-research.svg" alt="Research experience" width="100%" />
+
+<table>
+<tr>
+<td align="center" width="50%"><h2>3</h2>Research projects</td>
+<td align="center" width="50%"><h2>1</h2>Co-authored private manuscript</td>
+</tr>
+<tr>
+<td align="center"><h2>253,680</h2>CDC BRFSS records analyzed</td>
+<td align="center"><h2>951,300</h2>Reconciled test predictions</td>
+</tr>
+</table>
 
 ### [Cardiovascular Disease Prediction — FGGN](https://github.com/aarjupawara/cardio-fggn-risk-research)
 
@@ -195,28 +206,59 @@ A multimodal deep learning research project focused on distinguishing AI-generat
 
 **Technologies:** Python · PyTorch · VideoMAE · FFT · Deep Learning · Computer Vision · Attention Mechanisms · Explainable AI
 
-## Technical skills
+## <img src="./section-skills.svg" alt="Technical skills" width="100%" />
 
-<div align="center">
-<img alt="Python, C++, PyTorch, scikit-learn, OpenCV, PostgreSQL, MySQL, React, TypeScript, JavaScript, Docker, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=py,cpp,pytorch,sklearn,opencv,postgres,mysql,react,ts,js,docker,git,github,vscode&perline=7&theme=dark" />
-</div>
+### Programming & foundations
 
-| Category | Technologies and Skills |
-|---|---|
-| Programming Languages | Python, C++, SQL |
-| AI & Machine Learning | PyTorch, Scikit-learn, XGBoost, Deep Learning, Generative AI, RAG |
-| Computer Vision | YOLOv8, OpenCV, ByteTrack, CSRNet, VGG16, VideoMAE |
-| Explainable AI | SHAP, Model Interpretability, Fairness Evaluation, Model Calibration |
-| Data Science | Pandas, NumPy, SciPy, Statistics, Feature Engineering, Hypothesis Testing |
-| Data Engineering | ETL, DuckDB, dbt, Apache Parquet, Data Warehousing, Data Validation |
-| Data Visualization | Plotly, Streamlit, Matplotlib, Seaborn |
-| Backend Development | FastAPI, REST APIs, Pydantic, SQLAlchemy, Alembic |
-| Frontend Development | React, JavaScript, TypeScript, Vite, HTML, CSS |
-| Databases | PostgreSQL, MySQL, DuckDB, SQLite |
-| Digital Forensics | SHA-256, RSA, ELA, Perceptual Hashing, FFT |
-| Developer Tools | Git, GitHub, Docker, GitHub Actions, VS Code, Jupyter, pytest |
+<img src="https://skillicons.dev/icons?i=py,cpp&amp;theme=dark" alt="Programming &amp; foundations technology logos" height="44" />
 
-## Hackathons & achievements
+- **Programming Languages:** Python, C++, SQL
+
+### AI, machine learning & computer vision
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&amp;theme=dark" alt="AI, machine learning &amp; computer vision technology logos" height="44" />
+
+- **AI & Machine Learning:** PyTorch, Scikit-learn, XGBoost, Deep Learning, Generative AI, RAG
+- **Computer Vision:** YOLOv8, OpenCV, ByteTrack, CSRNet, VGG16, VideoMAE
+- **Explainable AI:** SHAP, Model Interpretability, Fairness Evaluation, Model Calibration
+
+### Data science & data engineering
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&amp;theme=dark" alt="Data science &amp; data engineering technology logos" height="44" />
+
+- **Data Science:** Pandas, NumPy, SciPy, Statistics, Feature Engineering, Hypothesis Testing
+- **Data Engineering:** ETL, DuckDB, dbt, Apache Parquet, Data Warehousing, Data Validation
+- **Databases:** PostgreSQL, MySQL, DuckDB, SQLite
+- **Data Visualization:** Plotly, Streamlit, Matplotlib, Seaborn
+
+### Application engineering
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,js,ts,vite,html,css&amp;theme=dark" alt="Application engineering technology logos" height="44" />
+
+- **Backend Development:** FastAPI, REST APIs, Pydantic, SQLAlchemy, Alembic
+- **Frontend Development:** React, JavaScript, TypeScript, Vite, HTML, CSS
+
+### Research & digital forensics
+
+- **Digital Forensics:** SHA-256, RSA, ELA, Perceptual Hashing, FFT
+
+### Developer tools & testing
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,githubactions,vscode&amp;theme=dark" alt="Developer tools &amp; testing technology logos" height="44" />
+
+- **Developer Tools:** Git, GitHub, Docker, GitHub Actions, VS Code, Jupyter, pytest
+
+## <img src="./section-dsa.svg" alt="DSA &amp; problem solving" width="100%" />
+
+Currently strengthening my data structures, algorithms and problem-solving skills through structured learning and consistent LeetCode practice.
+
+- Algorithmic thinking and problem-solving patterns.
+- Writing efficient and optimized Python solutions.
+- Preparing for technical interviews.
+
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aarju_pawara/)
+
+## <img src="./section-achievements.svg" alt="Hackathons &amp; achievements" width="100%" />
 
 | Competition | Project | Achievement |
 |---|---|---|
@@ -224,7 +266,7 @@ A multimodal deep learning research project focused on distinguishing AI-generat
 | AI for Bharat | INTEGRI | Shortlisted |
 | Smart India Hackathon | AI-Powered Criminal Network Analysis System | Solution Development |
 
-## Education
+## <img src="./section-education.svg" alt="Education" width="100%" />
 
 **Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat**
 
@@ -232,20 +274,19 @@ Bachelor of Technology — Artificial Intelligence
 
 2024–2028
 
-## Areas of interest
+## <img src="./section-interests.svg" alt="Areas of interest" width="100%" />
 
 Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision · Data Engineering · Generative AI · Explainable AI · Machine Unlearning · AI Safety & Integrity · Predictive Analytics · AI Research · Intelligent Systems
 
-## Connect with me
+## <img src="./section-connect.svg" alt="Connect with me" width="100%" />
 
 - **GitHub:** [aarjupawara](https://github.com/aarjupawara)
 - **LinkedIn:** [aarju-pawara](https://www.linkedin.com/in/aarju-pawara/)
-- **LeetCode:** [aarju_pawara](https://leetcode.com/u/aarju_pawara/)
 - **Email:** [aarjupawara2007@gmail.com](mailto:aarjupawara2007@gmail.com)
+- **LeetCode:** [aarju_pawara](https://leetcode.com/u/aarju_pawara/)
 
 <div align="center">
 
 **Open to collaborations, research opportunities and internships in AI, machine learning, data engineering and applied research.**
 
 </div>
-
