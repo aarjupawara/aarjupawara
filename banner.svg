@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<title id="t">Aarju Pawara — AI Engineering, Machine Learning, Data Engineering and Applied AI Research</title>
+<desc id="d">A midnight blue and violet gradient banner with an abstract network of data points.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080d1d"/><stop offset=".55" stop-color="#132651"/><stop offset="1" stop-color="#391c65"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#54e8f5"/><stop offset="1" stop-color="#b28aff"/></linearGradient>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#83a6db" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/><rect width="1200" height="330" rx="18" fill="url(#grid)"/>
+<g stroke="#a7c5ff" stroke-opacity=".23" fill="none"><path d="M795 67L910 42 1017 90 1120 42 1172 125 1124 225 1007 258 927 185 823 244 795 67 1017 90 927 185 910 42 1007 258 1172 125 1017 90 1124 225 927 185 1120 42"/><circle cx="1017" cy="90" r="58"/><circle cx="927" cy="185" r="77" stroke-dasharray="3 8"/></g>
+<g fill="#7be8fd"><circle cx="795" cy="67" r="4"/><circle cx="910" cy="42" r="5"/><circle cx="1017" cy="90" r="7"/><circle cx="927" cy="185" r="9"/><circle cx="823" cy="244" r="5"/></g>
+<g fill="#bf9dff"><circle cx="1120" cy="42" r="5"/><circle cx="1172" cy="125" r="4"/><circle cx="1124" cy="225" r="6"/><circle cx="1007" cy="258" r="5"/></g>
+<rect x="54" y="50" width="58" height="5" rx="2.5" fill="url(#accent)"/>
+<text x="54" y="91" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3.5" fill="#8de4f7">ARTIFICIAL INTELLIGENCE · SVNIT</text>
+<text x="51" y="162" font-family="Arial, Helvetica, sans-serif" font-size="69" font-weight="700" letter-spacing="-1.5" fill="#f1f6ff">Aarju Pawara</text>
+<text x="55" y="208" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#cad9fa">AI Engineering · Machine Learning · Data Engineering</text>
+<text x="55" y="242" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#bfa9ff">Applied AI Research</text>
+<text x="55" y="283" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#a7badf">Building intelligent, reliable and explainable systems.</text>
+<rect x="55" y="306" width="114" height="3" rx="1.5" fill="url(#accent)"/>
+</svg>
