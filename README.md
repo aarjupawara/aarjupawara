@@ -4,6 +4,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-aarjupawara-141b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aarjupawara)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1769aa?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarju-pawara/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/aarju_pawara/)
 [![Email](https://img.shields.io/badge/Email-Contact-6546b8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarjupawara2007@gmail.com)
 [![NightOwl](https://img.shields.io/badge/Live%20Project-NightOwl-087e9b?style=for-the-badge&logo=streamlit&logoColor=white)](https://nightowl-intelligence-mzrpky2tenhu59qyday9gk.streamlit.app)
 
