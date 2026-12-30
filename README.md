@@ -120,20 +120,6 @@ An analytical study of keyboard interaction behaviour using the CMU Keystroke Dy
 
 **Tech Stack:** Python · Pandas · NumPy · SciPy · Jupyter Notebook · FFT
 
-[Explore all public repositories →](https://github.com/aarjupawara?tab=repositories)
-
-## <img src="./section-research.svg" alt="Research experience" width="100%" />
-
-<table>
-<tr>
-<td align="center" width="50%"><h2>3</h2>Research projects</td>
-<td align="center" width="50%"><h2>1</h2>Co-authored private manuscript</td>
-</tr>
-<tr>
-<td align="center"><h2>253,680</h2>CDC BRFSS records analyzed</td>
-<td align="center"><h2>951,300</h2>Reconciled test predictions</td>
-</tr>
-</table>
 
 ### [Cardiovascular Disease Prediction — FGGN](https://github.com/aarjupawara/cardio-fggn-risk-research)
 
@@ -222,14 +208,6 @@ A multimodal deep learning research project focused on distinguishing AI-generat
 - **Computer Vision:** YOLOv8, OpenCV, ByteTrack, CSRNet, VGG16, VideoMAE
 - **Explainable AI:** SHAP, Model Interpretability, Fairness Evaluation, Model Calibration
 
-### Data science & data engineering
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&amp;theme=dark" alt="Data science &amp; data engineering technology logos" height="44" />
-
-- **Data Science:** Pandas, NumPy, SciPy, Statistics, Feature Engineering, Hypothesis Testing
-- **Data Engineering:** ETL, DuckDB, dbt, Apache Parquet, Data Warehousing, Data Validation
-- **Databases:** PostgreSQL, MySQL, DuckDB, SQLite
-- **Data Visualization:** Plotly, Streamlit, Matplotlib, Seaborn
 
 ### Application engineering
 
