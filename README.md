@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Aarju Pawara — AI Engineering, Machine Learning, Data Engineering and Applied AI Research" />
+<img src="./banner.svg" width="100%" alt="Aarju Pawara — AI Engineering, Machine Learning, Data Engineering and Applied AI Research" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-aarjupawara-141b2e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aarjupawara)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1769aa?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aarju-pawara/)
