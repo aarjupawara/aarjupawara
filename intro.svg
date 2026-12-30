@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="50" viewBox="0 0 1120 50" role="img" aria-label="Building intelligent, reliable and explainable systems to solve real-world problems.">
+<defs><clipPath id="reveal"><rect id="wipe" x="0" y="0" width="1120" height="50"/></clipPath></defs>
+<style>@media (prefers-reduced-motion: no-preference){#wipe{animation:appear 2s steps(65,end) both}@keyframes appear{from{width:0}to{width:1120px}}}</style>
+<rect x="1" y="1" width="1118" height="48" rx="8" fill="#182b46" stroke="#334e79"/>
+<text x="560" y="31" text-anchor="middle" clip-path="url(#reveal)" fill="#d4e6ff" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="20">Building intelligent, reliable and explainable systems to solve real-world problems.</text>
+</svg>

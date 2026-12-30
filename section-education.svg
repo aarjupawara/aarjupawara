@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="66" viewBox="0 0 1120 66" role="img" aria-label="EDUCATION">
+<defs><linearGradient id="b" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101d37"/><stop offset=".6" stop-color="#172b50"/><stop offset="1" stop-color="#312054"/></linearGradient><linearGradient id="a"><stop stop-color="#59e5fd"/><stop offset="1" stop-color="#b28aff"/></linearGradient></defs>
+<rect width="1120" height="66" rx="10" fill="url(#b)"/><rect x="1" y="1" width="1118" height="64" rx="9" fill="none" stroke="#718ac4" stroke-opacity=".3"/><rect x="10" y="14" width="4" height="38" rx="2" fill="url(#a)"/>
+<g transform="translate(18 7)" stroke="#93eafa" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="m10 20 16-8 16 8-16 8-16-8Zm6 4v10q10 8 20 0V24m6-4v14"/></g>
+<text x="78" y="42" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="26" letter-spacing="1.55" fill="#eef4ff">EDUCATION</text>
+<g stroke="#879de8" stroke-opacity=".23" fill="none"><path d="M955 14 1002 38 1051 12 1102 38 1051 53 1002 38 955 52"/><path d="M955 14 1051 53 1051 12"/></g>
+<g fill="#9ddfff"><circle cx="955" cy="14" r="2.5"/><circle cx="1002" cy="38" r="3.4"/><circle cx="1051" cy="12" r="2.5"/><circle cx="1102" cy="38" r="2.5"/><circle cx="1051" cy="53" r="2.5"/></g></svg>
