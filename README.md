@@ -240,6 +240,7 @@ Artificial Intelligence · Machine Learning · Deep Learning · Computer Vision 
 
 - **GitHub:** [aarjupawara](https://github.com/aarjupawara)
 - **LinkedIn:** [aarju-pawara](https://www.linkedin.com/in/aarju-pawara/)
+- **LeetCode:** [aarju_pawara](https://leetcode.com/u/aarju_pawara/)
 - **Email:** [aarjupawara2007@gmail.com](mailto:aarjupawara2007@gmail.com)
 
 <div align="center">
